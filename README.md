@@ -17,8 +17,8 @@ plus secure, reusable web platforms for student communities.
 
 </div>
 
-**Start here:** my [portfolio](https://portfolio.francescocopelli.it) for case studies,
-the [featured work](#featured-work) below for code, and [LinkedIn](https://linkedin.com/in/francesco-copelli) to get in touch.
+**Start here:** my [portfolio](https://portfolio.francescocopelli.it/work) for projects and case studies,
+and [LinkedIn](https://linkedin.com/in/francesco-copelli) to get in touch.
 
 ---
 
@@ -30,22 +30,6 @@ the [featured work](#featured-work) below for code, and [LinkedIn](https://linke
 - 🌍 **Treasurer & Webmaster at ESN Pisa**; **Financial Officer of ESN Italia (2026)** — previously ESNcard Officer — and member of both the **IT Commission (CommIT, Area Development)** and the Financial Committee; headed the Registration Working Group for ICE 2026
 - ⚙️ Currently building **reusable, edition-configurable event platforms** for the Erasmus Student Network: one codebase, every edition as configuration + data
 - 🗣️ Italian · English · Polish
-
-## Featured work
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [**Crypto Algorithms Visualizer**](https://github.com/francescocopelli/crypto-algorithms-visualizer) | Interactive lab for crypto students and teachers — step-by-step visualizations of 9 algorithm families, 6 attack scenarios, guided examples and quiz mode, no install needed | JavaScript |
-| [**ESN Expense Reimbursement**](https://portfolio.francescocopelli.it/work/esn-expense-reimbursement) | Platform for managing expense-reimbursement requests in ESN Italy sections, one-click deployable | Next.js · Supabase · Vercel |
-| [**ESN Pisa Assistant**](https://portfolio.francescocopelli.it/work/esn-pisa-assistant) | RAG assistant that answers only from official ESN Pisa documents (Statuto, Regolamento) | Python · FastAPI · ChromaDB |
-| [**Malware Analysis — Malbus**](https://portfolio.francescocopelli.it/work/dependability-secure-systems) | Static and dynamic analysis of three versions of the Malbus Android trojan, with cross-version comparison (Dependability & Secure Systems, UniPi) | Android · Reverse engineering |
-| [**Penetration Testing on Open5GS**](https://portfolio.francescocopelli.it/work/penetration-testing-open5gs) | Analysis and proof-of-concept of a privilege-escalation vulnerability in the Open5GS WebUI | Pentesting |
-| [**esn-toolkit**](https://github.com/francescocopelli/esn-toolkit) | Chrome extension to verify ESN partnerships and ESNcards, built for ESN Italia | JavaScript |
-| [**GCTA_ASE_2024-2025**](https://github.com/francescocopelli/GCTA_ASE_2024-2025) | Gacha-game backend in microservices: auth, transactions, auctions, item management | Python · Flask · Docker |
-
-More projects and case studies on my [portfolio](https://portfolio.francescocopelli.it/work).
-
-> My current ESN platform work is in private repositories while it's prepared for wider use — happy to talk about the architecture: rules versioned per edition, role-complete interfaces, notifications for material changes only.
 
 ## Tech stack
 
